@@ -41,8 +41,10 @@
 
 <h2 align="center">✨ 주요 기능</h2>
 
+<div align="center">
+
 | 기능 | 제공 내용 |
-| --- | --- |
+| :---: | :---: |
 | AI 응급 체크 | 증상과 섭취 의심 물질을 바탕으로 응급도와 초기 대처를 안내합니다. |
 | 응급 체크 리포트 | 이전 체크 결과를 조회하고 수의사 전달용 PDF를 내려받습니다. |
 | 음식 안전 | 식품별 위험도와 급여 방법을 검색합니다. |
@@ -52,14 +54,20 @@
 | 반려견과 케어 기록 | 여러 반려견의 정보를 등록·수정·삭제하고, 반려견별 기록과 일정을 달력에서 관리합니다. |
 | 회원·프로필 | 회원 가입, 로그인, JWT 인증과 프로필 관리를 지원합니다. |
 
+</div>
+
 <h2 align="center">🛠️ 기술 스택</h2>
 
+<div align="center">
+
 | 영역 | 기술 |
-| --- | --- |
+| :---: | :---: |
 | Frontend | Vue 3, Vue Router, Pinia, Axios, Vite |
 | Backend | Java 17, Spring Boot 3.5.0, Spring Security, JWT, MyBatis, Spring AI |
 | DB | MySQL, H2(백엔드 테스트) |
 | PDF | Openhtmltopdf |
+
+</div>
 
 <h2 align="center">📂 프로젝트 구조</h2>
 
