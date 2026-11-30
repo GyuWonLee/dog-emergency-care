@@ -5,11 +5,11 @@
   <p><a href="https://gyuwonlee.github.io/dog-emergency-care/">시연 영상 보기</a></p>
 </div>
 
-<h2 align="center">🐶 프로젝트 소개</h2>
+<h2 align="center">프로젝트 소개</h2>
 
 보호자가 반려견의 증상, 발생 시점, 섭취가 의심되는 음식이나 물질을 입력하면 AI 응급 체크 결과를 확인할 수 있습니다. 체크 결과는 수의사에게 전달할 PDF 리포트로 저장할 수 있습니다. 주변 동물병원 검색, 음식 안전 검색, 응급처치 영상, 사례 공유와 케어 기록도 한곳에서 제공합니다.
 
-<h2 align="center">🖼️ 서비스 화면</h2>
+<h2 align="center">서비스 화면</h2>
 
 <p align="center">
   <a href="assets/readme/dashboard.jpg"><img src="assets/readme/dashboard.jpg" alt="구해줘 멍즈 메인 화면" width="780" /></a>
@@ -22,6 +22,9 @@
 | <a href="assets/readme/emergency-check.jpg"><img src="assets/readme/emergency-check.jpg" alt="증상 입력과 응급 체크 결과" width="390" /></a> | <a href="assets/readme/vet-report.jpg"><img src="assets/readme/vet-report.jpg" alt="응급 체크 이력과 수의사 전달용 PDF" width="390" /></a> |
 
 </div>
+
+<details>
+<summary>화면 더 보기 · 병원 지도, 응급처치 영상, 케어 기록</summary>
 
 <div align="center">
 
@@ -39,12 +42,14 @@
 
 </div>
 
-<h2 align="center">✨ 주요 기능</h2>
+</details>
+
+<h2 align="center">주요 기능</h2>
 
 <div align="center">
 
 | 기능 | 제공 내용 |
-| :---: | :---: |
+| :--- | :--- |
 | AI 응급 체크 | 증상과 섭취 의심 물질을 바탕으로 응급도와 초기 대처를 안내합니다. |
 | 응급 체크 리포트 | 이전 체크 결과를 조회하고 수의사 전달용 PDF를 내려받습니다. |
 | 음식 안전 | 식품별 위험도와 급여 방법을 검색합니다. |
@@ -56,12 +61,12 @@
 
 </div>
 
-<h2 align="center">🛠️ 기술 스택</h2>
+<h2 align="center">기술 스택</h2>
 
 <div align="center">
 
 | 영역 | 기술 |
-| :---: | :---: |
+| :--- | :--- |
 | Frontend | Vue 3, Vue Router, Pinia, Axios, Vite |
 | Backend | Java 17, Spring Boot 3.5.0, Spring Security, JWT, MyBatis, Spring AI |
 | DB | MySQL, H2(백엔드 테스트) |
@@ -69,7 +74,7 @@
 
 </div>
 
-<h2 align="center">📂 프로젝트 구조</h2>
+<h2 align="center">프로젝트 구조</h2>
 
 ```text
 .
@@ -94,7 +99,7 @@
 └── docs
 ```
 
-<h2 align="center">🚀 로컬 실행</h2>
+<h2 align="center">로컬 실행</h2>
 
 ### 환경 변수
 
@@ -165,7 +170,7 @@ npm run build
 
 빌드 결과는 `src/main/resources/static`에 생성되어 Spring Boot 단독 실행에서도 최신 화면을 제공합니다.
 
-<h2 align="center">🧪 테스트</h2>
+<h2 align="center">테스트</h2>
 
 ### Backend
 
@@ -182,7 +187,7 @@ cd frontend
 npm run build
 ```
 
-<h2 align="center">🔌 주요 API</h2>
+<h2 align="center">주요 API</h2>
 
 <details>
 <summary>엔드포인트 목록</summary>
@@ -256,14 +261,14 @@ npm run build
 
 </details>
 
-<h2 align="center">🔒 보안 메모</h2>
+<h2 align="center">보안 메모</h2>
 
 - `.env`는 Git 추적 대상이 아닙니다.
 - 공개 저장소에는 `.env.example`처럼 placeholder 값만 올립니다.
 - `DB_URL`, `DB_USERNAME`, `DB_PASSWORD`, `JWT_SECRET`, 외부 API 키는 실제 값이 노출되지 않도록 `.env` 또는 배포 환경 변수로 관리합니다.
 - 운영 환경에서는 충분히 긴 `JWT_SECRET`을 반드시 설정하세요.
 
-<h2 align="center">📚 관련 자료</h2>
+<h2 align="center">관련 자료</h2>
 
 - [시연 영상](https://gyuwonlee.github.io/dog-emergency-care/)
 - [유스케이스 다이어그램](docs/Use-Case%20diagram.png) · [전체 ERD](docs/ERD/ERD_full.png)
