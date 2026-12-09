@@ -24,21 +24,13 @@
 </div>
 
 <details>
-<summary>화면 더 보기 · 병원 지도, 응급처치 영상, 케어 기록</summary>
+<summary>화면 더 보기 · 응급처치 영상, 케어 기록</summary>
 
 <div align="center">
 
-| 주변 동물병원 | 응급처치 영상 |
+| 응급처치 영상 | 케어 기록 |
 | :--- | :--- |
-| <a href="assets/readme/hospitals.jpg"><img src="assets/readme/hospitals.jpg" alt="주변 동물병원 지도와 검색 결과" width="390" /></a> | <a href="assets/readme/first-aid-videos.jpg"><img src="assets/readme/first-aid-videos.jpg" alt="응급처치 영상 검색과 분류" width="390" /></a> |
-
-</div>
-
-<div align="center">
-
-| 케어 기록 |
-| :--- |
-| <a href="assets/readme/care-calendar.jpg"><img src="assets/readme/care-calendar.jpg" alt="반려견별 관리 기록 달력" width="390" /></a> |
+| <a href="assets/readme/first-aid-videos.jpg"><img src="assets/readme/first-aid-videos.jpg" alt="응급처치 영상 검색과 분류" width="390" /></a> | <a href="assets/readme/care-calendar.jpg"><img src="assets/readme/care-calendar.jpg" alt="반려견별 관리 기록 달력" width="390" /></a> |
 
 </div>
 
