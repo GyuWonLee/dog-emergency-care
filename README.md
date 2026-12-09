@@ -16,6 +16,7 @@
 </p>
 
 <div align="center">
+
 | AI 응급 체크 | 수의사 전달용 리포트 |
 | :--- | :--- |
 | <a href="assets/readme/emergency-check.jpg"><img src="assets/readme/emergency-check.jpg" alt="증상 입력과 응급 체크 결과" width="390" /></a> | <a href="assets/readme/vet-report.jpg"><img src="assets/readme/vet-report.jpg" alt="응급 체크 이력과 수의사 전달용 PDF" width="390" /></a> |
@@ -26,6 +27,7 @@
 <summary>화면 더 보기 · 병원 지도, 응급처치 영상, 케어 기록</summary>
 
 <div align="center">
+
 | 주변 동물병원 | 응급처치 영상 |
 | :--- | :--- |
 | <a href="assets/readme/hospitals.jpg"><img src="assets/readme/hospitals.jpg" alt="주변 동물병원 지도와 검색 결과" width="390" /></a> | <a href="assets/readme/first-aid-videos.jpg"><img src="assets/readme/first-aid-videos.jpg" alt="응급처치 영상 검색과 분류" width="390" /></a> |
@@ -33,6 +35,7 @@
 </div>
 
 <div align="center">
+
 | 케어 기록 |
 | :--- |
 | <a href="assets/readme/care-calendar.jpg"><img src="assets/readme/care-calendar.jpg" alt="반려견별 관리 기록 달력" width="390" /></a> |
@@ -44,6 +47,7 @@
 ## ✨ 주요 기능
 
 <div align="center">
+
 | 기능 | 제공 내용 |
 | :--- | :--- |
 | AI 응급 체크 | 증상과 섭취 의심 물질을 바탕으로 응급도와 초기 대처를 안내합니다. |
@@ -60,6 +64,7 @@
 ## 🛠️ 기술 스택
 
 <div align="center">
+
 | 영역 | 기술 |
 | :--- | :--- |
 | Frontend | Vue 3, Vue Router, Pinia, Axios, Vite |
