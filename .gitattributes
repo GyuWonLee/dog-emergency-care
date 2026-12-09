@@ -1,2 +1,2 @@
-/mvnw text eol=lf
-*.cmd text eol=crlf
+# 언어 통계에서 빌드 결과물 제외 (frontend/ 빌드가 Spring 정적 폴더로 복사됨)
+src/main/resources/static/** linguist-generated
