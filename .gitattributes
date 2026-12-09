@@ -1,2 +1,4 @@
 # 언어 통계에서 빌드 결과물 제외 (frontend/ 빌드가 Spring 정적 폴더로 복사됨)
 src/main/resources/static/** linguist-generated
+# 스타일시트는 언어 통계에서 제외 (Vue·Java 코드 비중이 드러나도록)
+*.css linguist-detectable=false
